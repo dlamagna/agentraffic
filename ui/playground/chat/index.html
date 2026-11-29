@@ -4,15 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chat with Agent A · agentraffic</title>
-  <script>
-    /* Theme before first paint: the saved choice, else light (see common/js/theme.js). */
-    (function () {
-      var t;
-      try { t = localStorage.getItem('agentraffic-theme'); } catch (e) {}
-      if (t !== 'light' && t !== 'dark') t = 'light';
-      document.documentElement.setAttribute('data-theme', t);
-    })();
-  </script>
+  <!-- Shared look: theme, header and footer from dlamagna.github.io (see common/css/theme.css) -->
+  <script src="https://dlamagna.github.io/assets/js/chrome.js" data-project="AgenTraffic" data-project-url="https://dlamagna.github.io/agentraffic/" data-wrap="full"></script>
   <link rel="stylesheet" href="../../common/css/theme.css">
   <link rel="stylesheet" href="../../common/css/site.css">
   <script type="module" src="../../common/js/theme.js"></script>
@@ -116,7 +109,6 @@
     <h1>Chat with Agent A</h1>
     <div class="page-links">
       <nav data-site-nav="chat" aria-label="Site"></nav>
-      <div class="theme-toggle" data-theme-toggle></div>
     </div>
   </header>
   <section id="backendNote" class="backend-note" aria-labelledby="backendNoteTitle" hidden>

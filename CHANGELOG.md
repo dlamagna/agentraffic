@@ -7,6 +7,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- **Site look matches dlamagna.github.io.** Colours, fonts and radii now come from the shared theme (`https://dlamagna.github.io/assets/css/theme.css`); `ui/common/css/theme.css` maps this project's tokens onto it, with an offline copy in `shared-fallback.css`. Every page loads `chrome.js` from the home site, which adds the shared header (with the light/dark switch) and footer, and the theme choice is now stored under the shared `theme` key. The old per-page toggle is gone.
+
 ### Added
 
 - **Static demo fixtures** (`ui/agentverse/fixtures/`): 12 real recorded runs from the paper experiments (3 topologies × 4 tasks), sanitised, each with a reconstructed SSE replay (`events.json`) and an `index.json` provenance manifest.
